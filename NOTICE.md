@@ -1,8 +1,10 @@
 # 来源、署名与许可说明
 
-本包只在用户授权的 Work 云端任务中生成，尚未对外发布。新增的数学形式化由 ChatGPT/Codex 按用户提供的分类及证明路线编写；本轮没有为这些新编文件另行指定公开许可证。
+本仓库独立归档该分类定理的 Lean 证明，不代表 Left to Solve 已接受或核验本证明。新增的数学形式化由 ChatGPT/Codex 按用户提供的分类及证明路线编写；本轮没有为这些新编文件另行指定公开许可证。
 
-数学题目与用户提供的证明来源：
+数学题目与自然语言证明来源：
+
+- 发现题目的目录：[Left to Solve 的 mo-25053 条目](https://lefttosolve.com/p/mo-25053)。
 
 - 原题：https://mathoverflow.net/questions/25053
 - 已发布的更正题面提案：https://github.com/lefttosolve2/open-math-agents/issues/199128#issuecomment-7486432277
@@ -18,7 +20,7 @@
 
 ATLAS 的完整原始许可位于 `ATLAS-LICENSE`，并逐字嵌入单文件 `Mo25053Complete.lean`。该文件包含 Apache 2.0 正文以及正文前关于机器学习用途的附加说明，因此不将其简写为无附加说明的标准 Apache-2.0。
 
-ATLAS 上游原工具链是 Lean 4.35.0 / Mathlib `56a005855ea17e0b0958f73ec801ae140b0a1679`。先前轮次已将所需模块适配到本题固定环境，保留原证明强度并实际编译和审计。本轮复用该适配，没有重新实现它。原始文件、精确差异和 SHA-256 记录分别位于：
+ATLAS 上游原工具链是 Lean 4.35.0 / Mathlib `56a005855ea17e0b0958f73ec801ae140b0a1679`。先前轮次已将所需模块适配到本题固定环境，保留原证明强度并实际编译和审计。本轮复用该适配，没有重新实现它。原始文件、精确差异和 SHA-256 记录分别保留在完整复现包的下列路径（本仓库以合并后的单文件交付）：
 
 - `provenance/ATLAS-Birkhoff.original.lean`
 - `provenance/ATLAS-Birkhoff.patch`
